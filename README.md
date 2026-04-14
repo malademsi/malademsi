@@ -18,7 +18,7 @@
 - 🌱 Currently learning: C#
 - 🔭 Next project: TTS project (coming soon)
 - 💬 Ask me about: Python, Java, C/C++, JavaScript, React, FastAPI and PostgreSQL
-- 📍 Based in: Oujda, Morocco
+- 📍 Based in: Berkane, Morocco
 - 🌐 Languages: French, English, Bamanankan, Malinké
 
 ---
