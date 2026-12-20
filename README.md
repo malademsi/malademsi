@@ -1,41 +1,51 @@
 <div align="center">
 
-<h1>Hi, I’m Malamine Sissoko 👋</h1>
+<img src="./banner.svg" width="100%" alt="Malamine Sissoko — Computer science student building web and mobile apps in Berkane, Morocco" />
 
-<p>Computer science student in Berkane, Morocco · Web and mobile development</p>
+<p><strong>Hey, I’m Malamine 👋</strong> I build tools for the classroom, the office and the headphones on my desk.</p>
 
 <p>
-  <a href="https://www.linkedin.com/in/malamine-sissoko-31b740411"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:demsiacount@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://t.me/malademsi"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+  <a href="https://www.linkedin.com/in/malamine-sissoko-31b740411"><img src="https://img.shields.io/badge/LinkedIn-453580?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="mailto:demsiacount@gmail.com"><img src="https://img.shields.io/badge/Email-27214b?style=for-the-badge&amp;logo=gmail&amp;logoColor=ffbc91" alt="Email" /></a>
+  <a href="https://t.me/malademsi"><img src="https://img.shields.io/badge/Telegram-153b4d?style=for-the-badge&amp;logo=telegram&amp;logoColor=76efdd" alt="Telegram" /></a>
 </p>
 
 </div>
 
----
+## 🎧 On my desk · A French audiobook converter
 
-## What I’m building
+How do you get a computer to read **« Chapitre XII »** without spelling out the letters?
 
-I’m building an **offline audiobook converter** that turns French PDFs into chaptered M4B files. It reads scanned pages with OCR, removes repeated headers and footers, and uses Piper to narrate the text.
+<img src="./audiobook.svg" width="100%" alt="Text normalization example: Chapitre XII becomes Chapitre douze before narration." />
 
-One challenge I’ve enjoyed solving is making written French sound natural. Before generating speech, the app expands abbreviations and converts numbers and Roman numerals into words. You can review the text in Gradio before starting a long recording.
+I’m building a Python app that turns French PDFs into **chaptered M4B audiobooks**. It reads scanned pages, strips repeating headers and turns numbers and abbreviations into words before Piper reads the text aloud. Everything runs offline.
 
----
+<details>
+<summary><strong>🔎 Under the hood</strong></summary>
 
-## Other projects
+1. **Read** — PyMuPDF extracts text and OCRmyPDF handles scanned pages.
+2. **Review** — Gradio lets you check the chapters and correct the text before narration.
+3. **Listen** — Piper generates speech in segments. FFmpeg assembles the chapters, and interrupted jobs can resume.
+
+</details>
+
+## 🧰 My toolbox
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,ts,js,dart,c,cpp&amp;theme=dark" alt="Python, Java, TypeScript, JavaScript, Dart, C, C++" /><br />
+  <img src="https://skillicons.dev/icons?i=react,fastapi,flutter,postgres,docker,git,vite&amp;theme=dark" alt="React, FastAPI, Flutter, PostgreSQL, Docker, Git, Vite" />
+</p>
+
+## 🛠️ More things I’ve built
 
 | Project | What it does | Built with |
 | :--- | :--- | :--- |
-| School management | Helps staff manage enrollment, attendance, grades, report cards and payments. | React, TypeScript, FastAPI, PostgreSQL |
-| IT inventory | Tracks equipment, suppliers and who each device is assigned to. | Flutter, Dart |
-| Music player | Lets listeners browse a local song library and control playback. | React, JavaScript, Vite |
+| 🎓 **School management** | Staff can enroll students, record grades, issue report cards and track payments. | React · TypeScript · FastAPI · PostgreSQL |
+| 💻 **IT inventory** | Track devices, their suppliers and who’s using them. | Flutter · Dart |
+| 🎵 **Music player** | Browse a local music library and control playback. | React · JavaScript · Vite |
 
-I also contributed to [carsLocation](https://github.com/PrunelMel/carsLocation), a team project for managing car rentals. [View my contributions](https://github.com/PrunelMel/carsLocation/commits?author=demsiacount-prog).
+**🤝 Team project · [carsLocation](https://github.com/PrunelMel/carsLocation)** — I worked on the vehicle catalog, customer reservations and dashboards for rental agents and administrators. [Explore my commits →](https://github.com/PrunelMel/carsLocation/commits?author=demsiacount-prog)
 
 ---
 
-## About me
-
-- **Languages I code in:** Python, Java, TypeScript, JavaScript, Dart, C and C++.
-- **Currently learning:** C#.
-- **Languages I speak:** French, English, Bamanankan and Malinké.
+<p align="center">🌱 Learning <strong>C#</strong> &nbsp; · &nbsp; 🌍 I speak French, English, Bamanankan and Malinké.</p>

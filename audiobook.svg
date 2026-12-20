@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="152" viewBox="0 0 1080 152" role="img" aria-labelledby="title desc">
+  <title id="title">From a PDF to a French audiobook</title>
+  <desc id="desc">An example of text normalization: the Roman numeral in Chapitre XII becomes the spoken word douze.</desc>
+  <defs>
+    <linearGradient id="wave"><stop stop-color="#ad99ff"/><stop offset="1" stop-color="#6aefdb"/></linearGradient>
+    <path id="bars" d="M0-8v16M10-18v36M20-30v60M30-17v34M40-23v46M50-10v20M60-4v8M70-13v26"/>
+    <style>
+      @keyframes voice { 0%,100% { transform:scaleY(.45) } 55% { transform:scaleY(1.1) } }
+      @keyframes read { 0%,12% { transform:translateX(0) } 88%,100% { transform:translateX(964px) } }
+      @media (prefers-reduced-motion:no-preference) {
+        .sound { animation:voice 1.1s ease-in-out infinite }
+        .second { animation-delay:-.43s;animation-duration:.84s }
+        .third { animation-delay:-.25s;animation-duration:1.5s }
+        .progress { animation:read 8s ease-in-out infinite alternate }
+      }
+    </style>
+  </defs>
+  <rect width="1080" height="152" rx="16" fill="#13162f"/>
+  <g font-family="DejaVu Sans,Arial,sans-serif" fill="#fff8f3">
+    <text x="43" y="47" font-size="17" fill="#ffbc91" letter-spacing="3">PDF</text>
+    <text x="42" y="90" font-size="32" font-weight="bold">Chapitre <tspan fill="#ffbc91">XII</tspan></text>
+    <text x="371" y="47" font-size="17" fill="#7cead7" letter-spacing="3">AUDIO</text>
+    <text x="370" y="90" font-size="32" font-weight="bold">Chapitre <tspan fill="#7cead7">douze</tspan></text>
+  </g>
+  <path d="M292 70h37m-12-12 12 12-12 12" fill="none" stroke="#aba2db" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <g transform="translate(722 68)" stroke-width="5" stroke-linecap="round">
+    <g class="sound" stroke="#ad99ff"><use xlink:href="#bars"/></g>
+    <g class="sound second" stroke="#a0b5f6"><use xlink:href="#bars" x="80"/></g>
+    <g class="sound third" stroke="#89d0ea"><use xlink:href="#bars" x="160"/></g>
+    <g class="sound" stroke="#6aefdb"><use xlink:href="#bars" x="240"/></g>
+  </g>
+  <rect x="48" y="122" width="984" height="3" rx="1.5" fill="url(#wave)"/>
+  <circle class="progress" cx="58" cy="124" r="7" fill="#fff"/>
+</svg>

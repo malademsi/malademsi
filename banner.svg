@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="342" viewBox="0 0 1080 342" role="img" aria-labelledby="title desc">
+  <title id="title">Malamine Sissoko · Computer science student</title>
+  <desc id="desc">A train crosses a pixel-art city at sunset under a shooting star. Web and mobile development, Berkane, Morocco.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#111332"/><stop offset=".48" stop-color="#473380"/><stop offset=".78" stop-color="#db649b"/><stop offset="1" stop-color="#ffaf81"/>
+    </linearGradient>
+    <radialGradient id="glow"><stop stop-color="#ff845a" stop-opacity=".94"/><stop offset="1" stop-color="#ff71a3" stop-opacity="0"/></radialGradient>
+    <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#fff4ac"/><stop offset="1" stop-color="#ff7766"/></linearGradient>
+    <linearGradient id="shade"><stop stop-color="#0c112a" stop-opacity=".98"/><stop offset=".48" stop-color="#141338" stop-opacity=".85"/><stop offset=".76" stop-color="#141338" stop-opacity="0"/></linearGradient>
+    <linearGradient id="tail"><stop stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/></linearGradient>
+    <clipPath id="disc"><path d="M735 44h220v92H735zM735 140h220v14H735zM735 160h220v12H735zM735 180h220v10H735zM735 200h220v7H735zM735 220h220v5H735z"/></clipPath>
+    <path id="star" d="M-1-5h2v4h4v2H1v4h-2V1h-4v-2h4z" fill="#fff8e5"/>
+    <pattern id="lights" width="38" height="28" patternUnits="userSpaceOnUse">
+      <path fill="#ffc187" d="M5 6h5v7H5zM17 6h5v7h-5zM29 19h5v6h-5z"/>
+      <path fill="#8065bb" d="M5 19h5v6H5zM29 6h5v7h-5z"/>
+    </pattern>
+    <g id="coach">
+      <path fill="#27214b" d="M0 0h106v24H0z"/><path d="M0 16h106v3H0z" fill="#ff8195"/>
+      <path d="M6 5h94" stroke="#ffe4a7" stroke-width="7" stroke-dasharray="11 4" transform="translate(0 3)"/>
+    </g>
+    <style>
+      @keyframes twinkle { 50% { opacity:.22 } }
+      @keyframes crossing { from { transform:translateX(-470px) } to { transform:translateX(1120px) } }
+      @keyframes meteor { 0%,66% { transform:translate(0,0);opacity:0 } 69% { opacity:1 } 82%,100% { transform:translate(-230px,110px);opacity:0 } }
+      @media (prefers-reduced-motion:no-preference) {
+        .stars { animation:twinkle 3s ease-in-out infinite }
+        .delay { animation-delay:-1.5s }
+        .train { animation:crossing 19s linear -12s infinite }
+        .meteor { animation:meteor 8s linear -5s infinite }
+        .cursor { animation:twinkle 1.4s steps(2) infinite }
+      }
+    </style>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h1080v342H0z"/>
+  <circle cx="849" cy="158" r="278" fill="url(#glow)"/>
+  <g clip-path="url(#disc)"><circle cx="849" cy="151" r="97" fill="url(#sun)"/></g>
+  <g shape-rendering="crispEdges">
+    <path fill="#ffaab2" opacity=".55" d="M634 155h68v-6h53v6h35v4H634zM912 114h65v-6h49v6h54v5H912zM968 83h47v3h-47zM710 179h56v4h-56z"/>
+    <path fill="#8b4b91" d="M388 290v-38h105v-22h55v-10h46v-16h36v11h34v-14h19v-14h24v12h13v6h15v12h29v12h45v-13h21v-12h23v-9h20v7h40v-18h25v-11h18v-12h25v11h24v12h22v-8h23v-16h21v-7h33v137z"/>
+    <path fill="#46306d" d="M0 312v-38h258v-14h130v-20h65v-14h40v11h35v-20h35v-17h41v19h28v-12h15v-10h22v12h14v20h21v13h19v-7h27v17h21v-23h33v-8h17v-18h26v19h15v12h22v-11h42v-19h38v-13h33v-16h28v-12h25v16h30v133z"/>
+    <path fill="#241e50" d="M0 312v-31h470v-9h85v-31h49v7h39v-25h39v39h26v-16h16v-16h28v47h26v-14h15v-18h38v9h15v-16h16v-14h40v27h16v-12h11v-39h5v-8h4v-22h3v22h4v8h5v35h18v-13h37v-19h40v-14h35v123z"/>
+    <path fill="url(#lights)" d="M650 228h25v24h-25zM729 239h17v29h-17zM799 250h25v24h-25zM866 230h30v33h-30zM935 207h10v24h-10zM979 229h24v31h-24zM1014 209h23v41h-23z"/>
+    <path fill="url(#shade)" d="M0 0h1080v342H0z"/>
+    <g fill="#0d102a">
+      <path d="M0 310v-48h27v-14h38v15h44v12h18v-21h53v23h33v-11h38v7h47v-16h36v16h37v10h51v-18h25v-13h20v11h40v15h30v-46h36v29h22v-15h24v17h37v16h22v-17h32v7h32v22h86v-9h26v16h59v-23h53v-13h28v9h33v-30h32v-19h31v121H0z"/>
+      <path d="M554 232v-33h3v33zM542 207h27v3h-27zM565 232v-14h3v14zM1046 244v-49h3v49zM1039 199h17v3h-17z"/>
+    </g>
+    <path fill="url(#lights)" opacity=".8" d="M35 261h25v23H35zM142 261h24v17h-24zM302 264h22v24h-22zM461 270h40v21h-40zM541 242h27v34h-27zM599 252h16v30h-16zM1037 254h39v34h-39z"/>
+    <g transform="translate(0 301)"><g class="train">
+      <use xlink:href="#coach"/><use xlink:href="#coach" x="110"/><use xlink:href="#coach" x="220"/>
+      <path fill="#312756" d="M330 0h66v4h8v5h8v5h6v10h-88z"/>
+      <path fill="#ffe4a7" d="M335 5h12v7h-12zM351 5h12v7h-12zM378 5h18v4h6v3h-24zM410 16h8v4h-8z"/>
+      <path fill="#ff8195" d="M330 16h74v3h-74z"/>
+    </g></g>
+    <path fill="#070b1c" d="M0 325h1080v17H0z"/><path fill="#51427b" d="M0 325h1080v2H0z"/>
+  </g>
+  <g class="stars"><use xlink:href="#star" x="362" y="44"/><use xlink:href="#star" x="688" y="114"/><use xlink:href="#star" x="1004" y="45"/></g>
+  <g class="stars delay"><use xlink:href="#star" x="577" y="82"/><use xlink:href="#star" x="761" y="33"/><use xlink:href="#star" x="1050" y="126"/></g>
+  <path fill="#cbbafa" d="M34 32h2v2h-2zM252 21h3v3h-3zM501 55h2v2h-2zM621 30h3v3h-3zM652 74h2v2h-2zM733 82h3v3h-3zM806 42h2v2h-2zM905 23h3v3h-3zM957 66h2v2h-2zM1044 25h3v3h-3z"/>
+  <g class="meteor" opacity="0"><path fill="url(#tail)" d="M725 19l107-51-104 54z"/></g>
+  <g font-family="DejaVu Sans,Arial,sans-serif">
+    <text x="60" y="83" fill="#76efdd" font-family="monospace" font-size="20" font-weight="bold">&gt;_ demsiacount-prog</text>
+    <text x="56" y="153" fill="#fff8f3" font-weight="bold" font-size="55" letter-spacing="-2">Malamine Sissoko</text>
+    <path class="cursor" fill="#ffbb86" d="M584 150h26v5h-26z"/>
+    <text x="60" y="197" fill="#e2def7" font-size="24">Computer science student</text>
+    <text x="60" y="231" fill="#bcb6df" font-size="20">Web &amp; mobile development · Berkane, Morocco</text>
+  </g>
+</svg>
