@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="828" height="308" viewBox="0 0 828 308" role="img" aria-labelledby="title desc">
+  <title id="title">malademsi ~ projects</title>
+  <desc id="desc">A terminal lists four projects: a French audiobook converter, a school management app, an IT inventory and a team car rental project.</desc>
+  <style>
+    text { font-family: 'DejaVu Sans Mono', Consolas, monospace }
+    .line { font: 15px 'DejaVu Sans', Arial, sans-serif; fill: #f4f2ff }
+    .label { fill: #24243e }
+    .prompt { fill: #13756c }
+    @media (prefers-color-scheme: dark) {
+      .label { fill: #f4f2ff }
+      .prompt { fill: #76efdd }
+    }
+    @keyframes type { from { transform: translateX(-130px) } to { transform: translateX(0) } }
+    @keyframes blink { 50% { opacity: 0 } }
+    @keyframes show { from { opacity: 0 } to { opacity: 1 } }
+    @media (prefers-reduced-motion: no-preference) {
+      #typing { animation: type 1.3s steps(13) .2s backwards }
+      #cursor { animation: blink 1s step-end 5 }
+      .result { animation: show .2s ease-out backwards }
+      .result:nth-child(1) { animation-delay: 1.6s }
+      .result:nth-child(2) { animation-delay: 1.7s }
+      .result:nth-child(3) { animation-delay: 1.8s }
+      .result:nth-child(4) { animation-delay: 1.9s }
+    }
+  </style>
+  <rect x=".5" y=".5" width="827" height="243" rx="14" fill="#121425" stroke="#343451"/>
+  <path d="M1 42h826" stroke="#343451"/>
+  <circle cx="29" cy="21" r="5" fill="#ff8195"/>
+  <circle cx="49" cy="21" r="5" fill="#ffbb86"/>
+  <circle cx="69" cy="21" r="5" fill="#76efdd"/>
+  <text x="414" y="26" text-anchor="middle" font-size="14" fill="#abb2ce">malademsi  ~  projects</text>
+  <path d="M27 67l6 7-6 7" stroke="#76efdd" stroke-width="2.5" fill="none"/>
+  <text x="50" y="79" font-size="16" font-weight="bold" fill="#f4f2ff" textLength="130" lengthAdjust="spacingAndGlyphs">ls ~/projects</text>
+  <g id="typing">
+    <rect x="180" y="58" width="145" height="28" fill="#121425"/>
+    <rect id="cursor" x="182" y="65" width="8" height="17" fill="#ffbb86"/>
+  </g>
+  <g fill="#abb2ce" font-size="13">
+    <g class="result" transform="translate(0 117)">
+      <text x="26">01</text><text x="69" font-size="16" font-weight="bold" fill="#76efdd">audiobook/</text>
+      <text x="260" class="line">Turn French PDFs into narrated chapters, offline.</text>
+    </g>
+    <g class="result" transform="translate(0 150)">
+      <text x="26">02</text><text x="69" font-size="16" font-weight="bold" fill="#beb0ff">school/</text>
+      <text x="260" class="line">Manage grades, attendance and report cards.</text>
+    </g>
+    <g class="result" transform="translate(0 183)">
+      <text x="26">03</text><text x="69" font-size="16" font-weight="bold" fill="#beb0ff">it-stock/</text>
+      <text x="260" class="line">Keep track of devices and who uses them.</text>
+    </g>
+    <g class="result" transform="translate(0 216)">
+      <text x="26">04</text><text x="69" font-size="16" font-weight="bold" fill="#beb0ff">cars-location/</text>
+      <text x="260" class="line">Book a rental car and manage reservations.</text>
+    </g>
+  </g>
+  <path class="prompt" d="M24 278h3l6 8-6 8h-3l6-8zm476 0h3l6 8-6 8h-3l6-8z"/>
+  <g class="label" font-weight="bold" font-size="16">
+    <text x="50" y="292">toolbox</text><text x="526" y="292">learning</text>
+  </g>
+</svg>

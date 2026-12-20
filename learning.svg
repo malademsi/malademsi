@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="447" height="40" viewBox="0 0 447 40" role="img" aria-label="Currently learning C#">
+  <style>
+    text { font-family: 'DejaVu Sans Mono', Consolas, monospace; fill: #515574 }
+    .language { fill: #a44710 }
+    @media (prefers-color-scheme: dark) {
+      text { fill: #abb2ce }
+      .language { fill: #ffbb86 }
+    }
+  </style>
+  <text class="language" x="147" y="27" font-size="20" font-weight="bold">C#</text>
+  <text x="187" y="25" font-size="14">// in progress</text>
+</svg>
