@@ -60,7 +60,7 @@
   <path fill="#cbbafa" d="M34 32h2v2h-2zM252 21h3v3h-3zM501 55h2v2h-2zM621 30h3v3h-3zM652 74h2v2h-2zM733 82h3v3h-3zM806 42h2v2h-2zM905 23h3v3h-3zM957 66h2v2h-2zM1044 25h3v3h-3z"/>
   <g class="meteor" opacity="0"><path fill="url(#tail)" d="M725 19l107-51-104 54z"/></g>
   <g font-family="DejaVu Sans,Arial,sans-serif">
-    <text x="60" y="83" fill="#76efdd" font-family="monospace" font-size="20" font-weight="bold">&gt;_ demsiacount-prog</text>
+    <text x="60" y="83" fill="#76efdd" font-family="monospace" font-size="20" font-weight="bold">&gt;_ malademsi</text>
     <text x="56" y="153" fill="#fff8f3" font-weight="bold" font-size="55" letter-spacing="-2">Malamine Sissoko</text>
     <path class="cursor" fill="#ffbb86" d="M584 150h26v5h-26z"/>
     <text x="60" y="197" fill="#e2def7" font-size="24">Computer science student</text>
